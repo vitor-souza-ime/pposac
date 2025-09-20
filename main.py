@@ -10,7 +10,7 @@ import time
 import os
 
 ENV_ID = "Humanoid-v4"
-TIMESTEPS = 100000  # Aumentado para ver melhor aprendizado
+TIMESTEPS = 1000000  # Aumentado para ver melhor aprendizado
 
 # Callback simplificado e robusto
 class LearningCurveLogger(BaseCallback):
